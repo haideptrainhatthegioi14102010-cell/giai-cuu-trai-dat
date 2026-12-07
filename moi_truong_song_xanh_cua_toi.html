@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Website cá nhân về môi trường sống xanh và những hành động bảo vệ Trái Đất.">
+<title>Môi Trường Sống Xanh | Website của tôi</title>
+<style>
+:root{--green:#176b3a;--dark:#104e2c;--mint:#e4f5e6;--ink:#234331}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;color:var(--ink);background:#f6fbf6;line-height:1.6}
+header{background:var(--green);color:#fff;text-align:center;padding:28px 16px}
+header h1{margin:0;font-size:clamp(25px,5vw,38px)}
+header p{margin:7px 0 0}
+nav{position:sticky;top:0;z-index:5;background:var(--dark);display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:11px}
+nav a{color:white;text-decoration:none;font-weight:bold;padding:8px 13px;border-radius:20px}
+nav a:hover{background:#2d8050}
+.hero{min-height:390px;display:grid;place-items:center;text-align:center;color:white;padding:55px 20px;background:linear-gradient(#062b18a8,#062b18a8),url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=85') center/cover}
+.hero h2{font-size:clamp(30px,6vw,48px);margin:0 0 12px}
+.hero p{font-size:18px;max-width:650px;margin:0 auto 22px}
+.btn{display:inline-block;background:#35a853;color:white;border:0;border-radius:25px;padding:12px 23px;font-weight:bold;text-decoration:none;cursor:pointer}
+section{padding:52px max(6%,calc((100% - 1100px)/2))}
+section h2{text-align:center;color:var(--green);font-size:28px;margin:0 0 12px}
+.lead{text-align:center;max-width:760px;margin:0 auto 28px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;border-radius:16px;overflow:hidden;box-shadow:0 5px 18px #153c2412}
+.card img{width:100%;height:175px;object-fit:cover;display:block}
+.card .body{padding:17px}
+.card h3{margin:0 0 7px;color:#205d37}
+.green-section{background:var(--mint)}
+.solution{background:white;border-radius:15px;padding:22px;text-align:center;box-shadow:0 4px 14px #153c2410}
+.solution .emoji{font-size:35px}
+.challenge{max-width:650px;margin:auto;background:white;padding:22px;border-radius:16px;box-shadow:0 5px 18px #153c2412}
+.task{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #e7eee8}
+.task:last-of-type{border:0}
+.task input{width:18px;height:18px;accent-color:#238345}
+#progress{text-align:center;font-weight:bold;color:var(--green);margin:18px 0 8px}
+.about{max-width:760px;margin:auto;text-align:center}
+footer{background:var(--dark);color:white;text-align:center;padding:28px 15px}
+footer p{margin:5px}
+@media(max-width:520px){nav{gap:2px}nav a{font-size:13px;padding:7px 9px}.hero{min-height:340px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>🌿 MÔI TRƯỜNG SỐNG XANH</h1>
+  <p>Chung tay bảo vệ Trái Đất – Xây dựng tương lai xanh</p>
+</header>
+<nav>
+  <a href="#home">Trang chủ</a><a href="#issues">Thực trạng</a><a href="#solutions">Giải pháp</a><a href="#challenge">Thử thách xanh</a><a href="#about">Giới thiệu</a>
+</nav>
+<main>
+  <section class="hero" id="home">
+    <div>
+      <h2>HÃY SỐNG XANH MỖI NGÀY!</h2>
+      <p>Một hành động nhỏ hôm nay có thể tạo nên thay đổi lớn cho môi trường ngày mai.</p>
+      <a class="btn" href="#solutions">Khám phá ngay</a>
+    </div>
+  </section>
+  <section id="issues">
+    <h2>🌍 Những vấn đề môi trường</h2>
+    <p class="lead">Môi trường đang phải đối mặt với nhiều thách thức. Hiểu rõ vấn đề là bước đầu tiên để chúng ta cùng thay đổi.</p>
+    <div class="cards">
+      <article class="card"><img src="https://images.unsplash.com/photo-1530587191325-3db32d826c18?auto=format&fit=crop&w=700&q=80" alt="Khói bụi và ô nhiễm không khí"><div class="body"><h3>Ô nhiễm không khí</h3><p>Khói bụi từ giao thông và hoạt động sản xuất làm giảm chất lượng không khí.</p></div></article>
+      <article class="card"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=80" alt="Biển và nguồn nước"><div class="body"><h3>Ô nhiễm nguồn nước</h3><p>Rác thải và nước thải chưa được xử lý có thể gây hại cho sông, hồ và biển.</p></div></article>
+      <article class="card"><img src="https://images.unsplash.com/photo-1604187351574-c75ca79f5807?auto=format&fit=crop&w=700&q=80" alt="Rác thải cần được phân loại"><div class="body"><h3>Rác thải nhựa</h3><p>Đồ nhựa dùng một lần tồn tại lâu trong môi trường và ảnh hưởng đến sinh vật.</p></div></article>
+    </div>
+  </section>
+  <section class="green-section" id="solutions">
+    <h2>🌱 Giải pháp bảo vệ môi trường</h2>
+    <p class="lead">Bắt đầu từ những thói quen đơn giản trong gia đình, trường học và cộng đồng.</p>
+    <div class="cards">
+      <div class="solution"><div class="emoji">🌳</div><h3>Trồng cây xanh</h3><p>Chăm sóc cây và bảo vệ không gian xanh.</p></div>
+      <div class="solution"><div class="emoji">♻️</div><h3>Phân loại, tái chế</h3><p>Phân loại rác đúng cách và tái sử dụng khi có thể.</p></div>
+      <div class="solution"><div class="emoji">💧</div><h3>Tiết kiệm nước</h3><p>Khóa vòi nước khi không sử dụng, tránh lãng phí.</p></div>
+      <div class="solution"><div class="emoji">💡</div><h3>Tiết kiệm điện</h3><p>Tắt đèn và thiết bị điện khi ra khỏi phòng.</p></div>
+    </div>
+  </section>
+  <section id="challenge">
+    <h2>💚 Thử thách sống xanh</h2>
+    <p class="lead">Đánh dấu những việc bạn sẽ thực hiện. Tiến độ sẽ được cập nhật ngay bên dưới!</p>
+    <div class="challenge">
+      <label class="task"><input type="checkbox"> Mang bình nước cá nhân</label>
+      <label class="task"><input type="checkbox"> Không xả rác bừa bãi</label>
+      <label class="task"><input type="checkbox"> Hạn chế túi nilon</label>
+      <label class="task"><input type="checkbox"> Tiết kiệm điện và nước</label>
+      <label class="task"><input type="checkbox"> Trồng hoặc chăm sóc cây xanh</label>
+      <div id="progress">Bạn đã hoàn thành 0/5 hành động 🌱</div>
+      <div style="text-align:center"><button class="btn" id="reset" type="button">Làm lại thử thách</button></div>
+    </div>
+  </section>
+  <section class="green-section" id="about">
+    <div class="about">
+      <h2>🌏 Về website này</h2>
+      <p>Đây là website học tập với chủ đề <b>Môi trường sống xanh</b>, nhằm nâng cao ý thức bảo vệ thiên nhiên và khuyến khích mọi người hình thành thói quen sống thân thiện với môi trường.</p>
+      <p><b>Thông điệp:</b> Bảo vệ môi trường không phải là việc của riêng ai – mỗi người đều có thể góp sức từ hôm nay.</p>
+    </div>
+  </section>
+</main>
+<footer><div style="font-size:28px">🌍 💚 🌿</div><b>VÌ MỘT TRÁI ĐẤT XANH</b><p>Website học tập về môi trường sống</p><p>© 2026</p></footer>
+<script>
+const checks=[...document.querySelectorAll('.task input')];
+const progress=document.getElementById('progress');
+function update(){const n=checks.filter(x=>x.checked).length;progress.textContent=`Bạn đã hoàn thành ${n}/${checks.length} hành động ${n===checks.length?'🎉 Tuyệt vời!':'🌱'}`;}
+checks.forEach(x=>x.addEventListener('change',update));
+document.getElementById('reset').addEventListener('click',()=>{checks.forEach(x=>x.checked=false);update();});
+</script>
+</body>
+</html>
